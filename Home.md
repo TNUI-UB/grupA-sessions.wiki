@@ -1,1 +1,1 @@
-Welcome to the grupA-sessions wiki!
+[Llista de sessions amb el que farem](Sessions)
