@@ -1,1 +1,4 @@
-[Llista de sessions amb el que farem](Sessions)
+### Pràctica 1
+- [20171002 - 2 octubre](20171002)
+- [20171009 - 9 octubre](20171009)
+- [20171016 - 16 octubre](20171016)
