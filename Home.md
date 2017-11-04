@@ -9,3 +9,10 @@
 
 ### Pràctica 3
 - [20171113 - 13 novembre](20171113)
+
+
+---
+
+Recursos:
+
+- [PEP 8 -- Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
